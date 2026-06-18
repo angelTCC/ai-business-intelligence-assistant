@@ -1,0 +1,180 @@
+
+```
+
+ai-business-intelligence-assistant/
+│
+├── README.md
+├── LICENSE
+├── .env
+├── .env.example
+├── pyproject.toml
+├── requirements.txt
+│
+├── app/
+│ │
+│ ├── main.py
+│ │
+│ ├── api/
+│ │ ├── routes/
+│ │ │ ├── health.py
+│ │ │ ├── chat.py
+│ │ │ ├── reports.py
+│ │ │ ├── documents.py
+│ │ │ └── users.py
+│ │ │
+│ │ ├── dependencies/
+│ │ └── middleware/
+│ │
+│ ├── services/
+│ │ ├── chat_service.py
+│ │ ├── report_service.py
+│ │ ├── analytics_service.py
+│ │ ├── document_service.py
+│ │ └── user_service.py
+│ │
+│ ├── repositories/
+│ │ ├── user_repository.py
+│ │ ├── document_repository.py
+│ │ ├── report_repository.py
+│ │ └── conversation_repository.py
+│ │
+│ ├── models/
+│ │ ├── user.py
+│ │ ├── document.py
+│ │ ├── report.py
+│ │ └── conversation.py
+│ │
+│ ├── schemas/
+│ │ ├── chat.py
+│ │ ├── report.py
+│ │ ├── document.py
+│ │ └── user.py
+│ │
+│ ├── core/
+│ │ ├── config.py
+│ │ ├── database.py
+│ │ ├── logging.py
+│ │ ├── security.py
+│ │ └── exceptions.py
+│ │
+│ └── utils/
+│ ├── dates.py
+│ ├── files.py
+│ └── helpers.py
+│
+├── ai/
+│ │
+│ ├── agents/
+│ │ ├── assistant.py
+│ │ ├── planner.py
+│ │ ├── analyst.py
+│ │ ├── reporting_agent.py
+│ │ └── tool_executor.py
+│ │
+│ ├── tools/
+│ │ ├── database_tool.py
+│ │ ├── spreadsheet_tool.py
+│ │ ├── search_tool.py
+│ │ ├── report_tool.py
+│ │ └── email_tool.py
+│ │
+│ ├── rag/
+│ │ ├── indexer.py
+│ │ ├── retriever.py
+│ │ ├── vector_store.py
+│ │ ├── embeddings.py
+│ │ └── chunking.py
+│ │
+│ ├── llms/
+│ │ ├── openai.py
+│ │ ├── openrouter.py
+│ │ ├── anthropic.py
+│ │ └── local.py
+│ │
+│ ├── prompts/
+│ │ ├── analyst.txt
+│ │ ├── reporting.txt
+│ │ ├── planner.txt
+│ │ └── chat.txt
+│ │
+│ ├── training/
+│ │
+│ └── evaluation/
+│ ├── benchmark.py
+│ └── metrics.py
+│
+├── integrations/
+│ │
+│ ├── whatsapp/
+│ │ ├── client.py
+│ │ ├── webhook.py
+│ │ └── formatter.py
+│ │
+│ ├── email/
+│ │ ├── sender.py
+│ │ ├── templates.py
+│ │ └── client.py
+│ │
+│ ├── telegram/
+│ │
+│ ├── slack/
+│ │
+│ ├── google_sheets/
+│ │ ├── reader.py
+│ │ └── writer.py
+│ │
+│ ├── google_drive/
+│ │
+│ ├── postgres/
+│ │
+│ ├── mysql/
+│ │
+│ └── sqlserver/
+│
+├── data/
+│ │
+│ ├── raw/
+│ ├── processed/
+│ ├── uploads/
+│ ├── reports/
+│ ├── vector_db/
+│ └── artifacts/
+│
+├── scripts/
+│ │
+│ ├── ingest_documents.py
+│ ├── rebuild_index.py
+│ ├── generate_embeddings.py
+│ ├── migrate.py
+│ └── seed.py
+│
+├── tests/
+│ │
+│ ├── unit/
+│ ├── integration/
+│ └── e2e/
+│
+├── deployment/
+│ │
+│ ├── docker/
+│ │ ├── Dockerfile
+│ │ └── docker-compose.yml
+│ │
+│ ├── kubernetes/
+│ │
+│ ├── modal/
+│ │
+│ └── nginx/
+│
+├── docs/
+│ │
+│ ├── architecture.md
+│ ├── api.md
+│ ├── deployment.md
+│ └── roadmap.md
+│
+└── notebooks/
+├── experiments.ipynb
+├── rag_tests.ipynb
+└── evaluation.ipynb
+```
